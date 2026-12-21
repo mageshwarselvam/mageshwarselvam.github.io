@@ -328,6 +328,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 .bar nav a.cvbtn{white-space:nowrap}
 @media (max-width:1050px){.bar nav a:not(.cvbtn){display:none}.bar b{grid-column:1/10}.bar nav{grid-column:10/13}}
+
+/* ===== tighter layout: centred max width, less dead space ===== */
+.g{max-width:1280px;margin-left:auto;margin-right:auto}
+.hero .txt{grid-column:1/8}
+.hero .reelwrap{grid-column:8/13;justify-self:center}
+.proj{padding-top:64px}.social,.video{padding-top:64px}.index{padding-top:56px}.about{padding-top:72px}.contact{padding-top:72px}
+.proj .head,.shead{padding-top:12px}
+.kwrap,.mosaic,.expo,.wide,.vgroup,.feed,.tabs{margin-top:24px!important}
+.facts,.copy,.light-nums,.bars,.links{margin-top:24px}
+details.more{margin-top:18px}
+.dark{margin-top:32px;padding:40px 0 32px}
+.cv{margin-top:44px}
+.vgroup h3{margin-bottom:12px}
+.note{margin-top:16px}
+
 /* ===== Hero ===== */
 .hero{position:relative;background:#15110e;color:#f1e9dc;overflow:hidden;padding:40px 0 48px}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 70% 30%,rgba(217,179,94,.10),transparent 55%),radial-gradient(140% 120% at 50% 50%,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
@@ -396,6 +411,7 @@ details.more .more-in .facts{margin-top:8px}
   .mcta a.gold{background:var(--gold);color:#1b1713}
   .contact{padding-bottom:110px}
 }
+@media (max-width:900px){.hero .txt,.hero .reelwrap{grid-column:1/13}.proj{padding-top:52px}}
 @media (prefers-reduced-motion:reduce){.chip i{animation:none}.btn:hover{transform:none}}
 
 </style>
