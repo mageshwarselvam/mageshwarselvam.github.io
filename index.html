@@ -326,6 +326,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .mosaic .m1,.mosaic .t1{max-height:560px}
 .kwrap{grid-template-columns:minmax(0,1fr) minmax(0,.62fr)}
 
+.bar nav a.cvbtn{white-space:nowrap}
+@media (max-width:1050px){.bar nav a:not(.cvbtn){display:none}.bar b{grid-column:1/10}.bar nav{grid-column:10/13}}
 /* ===== Hero ===== */
 .hero{position:relative;background:#15110e;color:#f1e9dc;overflow:hidden;padding:40px 0 48px}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 70% 30%,rgba(217,179,94,.10),transparent 55%),radial-gradient(140% 120% at 50% 50%,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
