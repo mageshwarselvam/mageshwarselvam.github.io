@@ -537,6 +537,15 @@ details.more .more-in .facts{margin-top:8px}
 .film .cap span{display:block;color:#9fb6c8;font-size:13px;margin-top:4px}
 @media (max-width:600px){.film .screen{border-radius:12px}.film .snd{right:8px;bottom:8px;padding:6px 11px;font-size:12px}}
 
+/* ===== Showreel button and player ===== */
+#reelbtn{font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:9px}
+.reeldlg{border:0;padding:0;margin:auto;background:#000;border-radius:16px;overflow:visible;width:min(94vw,calc(86svh*16/9));max-width:none;max-height:none;box-shadow:0 40px 140px rgba(0,0,0,.7)}
+.reeldlg::backdrop{background:rgba(9,7,5,.9)}
+.reeldlg video{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#000}
+.reeldlg .x{position:absolute;right:0;top:-50px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font:400 27px/1 var(--text);cursor:pointer}
+.reeldlg .x:hover{background:rgba(255,255,255,.3)}
+@media (max-width:600px){.reeldlg,.reeldlg video{border-radius:10px}}
+
 /* ===== Alignment: every gallery fills the same column as its heading ===== */
 .kwrap,.mosaic,.expo,.wide{max-width:none}
 .kwrap.mswrap{grid-template-columns:minmax(0,1fr) minmax(0,.9375fr);gap:8px}.kwrap .kgrid{gap:8px;margin-bottom:0}
@@ -586,6 +595,7 @@ details.more .more-in .facts{margin-top:8px}
       <p class="say">I turn brands into stories people stop for, on the feed, on film and in the numbers.</p>
       <div class="ctas">
         <a class="btn gold" href="#reel-feature">See my work</a>
+        <button class="btn ghost" type="button" id="reelbtn" aria-haspopup="dialog"><svg viewBox="0 0 12 14" width="11" height="13" aria-hidden="true"><path d="M0 0l12 7-12 7z" fill="currentColor"/></svg>Showreel</button>
         <a class="btn ghost" href="assets/Mageshwar_Selvam_CV.pdf" download>Download CV</a>
       </div>
       <div class="reach2">
@@ -658,6 +668,10 @@ details.more .more-in .facts{margin-top:8px}
     <p class="note small mid">Recreations of campaign themes I led at Trackerwave (2024–25) and Arudra (2025–26), using each brand's own photography and logo.</p>
   </div>
 </section>
+<dialog class="reeldlg" id="reeldlg" aria-label="Showreel">
+  <button class="x" type="button" id="reelx" aria-label="Close showreel">×</button>
+  <video id="reelv" src="assets/showreel-2026.mp4" poster="assets/showreel-2026-poster.jpg" controls playsinline preload="none" aria-label="Mageshwar Selvam's showreel: career journey, social posts, reels, short films, a trade-show stand, brand identity, logos, pitch decks and concepts"></video>
+</dialog>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged post"><img alt=""></div>
 <section class="video" id="video">
   <div class="g">
@@ -1053,12 +1067,20 @@ details.more .more-in .facts{margin-top:8px}
 })();
 </script>
 <script>
+/* showreel player */
+(function(){
+  var d=document.getElementById('reeldlg'),v=document.getElementById('reelv');
+  document.getElementById('reelbtn').addEventListener('click',function(){d.showModal();v.currentTime=0;v.play().catch(function(){});});
+  document.getElementById('reelx').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  d.addEventListener('close',function(){v.pause();});
+})();
 /* what visitors click */
 document.addEventListener('click',function(e){
   if(!window.gtag)return;
-  var el=e.target.closest('a,#playsnd,#sndbtn');if(!el)return;
+  var el=e.target.closest('a,#playsnd,#sndbtn,#reelbtn');if(!el)return;
   var h=el.getAttribute('href')||'',n='';
-  if(el.id==='playsnd'||(el.id==='sndbtn'&&el.getAttribute('aria-pressed')==='true'))n='showreel_play';
+  if(el.id==='reelbtn'||el.id==='playsnd'||(el.id==='sndbtn'&&el.getAttribute('aria-pressed')==='true'))n='showreel_play';
   else if(/\.pdf$/.test(h))n='cv_download';
   else if(/youtu/.test(h))n='video_click';
   else if(/^mailto:/.test(h))n='email_click';
