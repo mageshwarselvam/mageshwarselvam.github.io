@@ -7,7 +7,10 @@
 if(location.hostname==='mageshwarselvam.github.io'){
   var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-HKGYCP0LQV';document.head.appendChild(g);
   window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
-  gtag('js',new Date());gtag('config','G-HKGYCP0LQV');
+  gtag('js',new Date());
+  /* short links: ?c=name is reported as the campaign */
+  var c=new URLSearchParams(location.search).get('c');
+  gtag('config','G-HKGYCP0LQV',c?{campaign_name:c,campaign_source:'application',campaign_medium:'link'}:{});
 }
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
