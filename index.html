@@ -524,6 +524,39 @@ details.more .more-in .facts{margin-top:8px}
   .feat .phone{grid-area:3/1/4/5;margin-top:26px;height:auto;width:min(80vw,360px)}
 }
 
+/* ===== Arudra film: full-width, centred ===== */
+.film{color:#fff;background:radial-gradient(60% 70% at 50% 55%,#17496d 0%,rgba(13,56,88,.45) 45%,transparent 80%),#050c13;padding:clamp(40px,6vh,72px) clamp(20px,4vw,64px) clamp(40px,6vh,72px)}
+.film .in{max-width:1312px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center}
+.film .tagl{background:var(--tag);color:#1b1713;font:700 12px/1.1 var(--text);letter-spacing:.16em;text-transform:uppercase;padding:7px 10px 6px}
+.film h2{margin:18px 0 clamp(20px,3vh,32px);font:600 clamp(34px,4.6vw,72px)/1 var(--display);color:#f3eadc}
+.film h2 em{color:#f29723;font-style:italic}
+.film .screen{position:relative;width:min(100%,max(320px,calc((100svh - 330px)*16/9)));aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#050c13;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 120px rgba(0,0,0,.6),0 0 120px rgba(242,151,35,.14)}
+.film video{display:block;width:100%;height:100%;object-fit:cover}
+.film .snd{left:auto;right:16px;transform:none}
+.film .cap{margin-top:clamp(18px,3vh,30px);font:500 16px/1.5 var(--text)}
+.film .cap span{display:block;color:#9fb6c8;font-size:13px;margin-top:4px}
+@media (max-width:600px){.film .screen{border-radius:12px}.film .snd{right:8px;bottom:8px;padding:6px 11px;font-size:12px}}
+
+/* ===== Alignment: every gallery fills the same column as its heading ===== */
+.kwrap,.mosaic,.expo,.wide{max-width:none}
+.kwrap.mswrap{grid-template-columns:minmax(0,1fr) minmax(0,.9375fr);gap:8px}.kwrap .kgrid{gap:8px;margin-bottom:0}
+.feed.posters{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.vgrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact .meta{grid-template-columns:repeat(3,1fr)}
+.mosaic .m3 img{transform:none}.mosaic .m3{grid-column:1/7;aspect-ratio:16/9}.mosaic .m4{grid-column:7/13;aspect-ratio:16/9}.mosaic .m2 img{object-position:68% 50%}
+@media (min-width:901px){.hero4 .stage{padding-right:max(clamp(20px,4vw,64px),calc((100vw - 1440px)/2 + 64px));padding-left:max(clamp(20px,4vw,64px),calc((100vw - 1440px)/2 + 64px))}.hero4 .wall{padding-right:0}.hero4 .col{width:min(14.2vw,200px)}.hero4 h1{font-size:min(9.3vw,146px,max(17svh,84px))}}
+@media (max-width:900px){.hero4 .intro,.hero4 .pitch,.hero4 .wall{padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}}
+.label{gap:6px 16px;align-items:flex-end}.label>span:first-child{line-height:1.35}.label .mid{flex:none}
+@media (max-width:900px){.kwrap.mswrap{grid-template-columns:minmax(0,1fr)}.kwrap .kreel{max-width:none}}
+@media (max-width:640px){.feed.posters{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-auto-columns:auto;overflow:visible;padding-bottom:0;gap:26px}.vgrid.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+  .feed.ig,.feed.li{grid-auto-flow:row;grid-auto-columns:auto;overflow:visible;padding-bottom:0}
+  .feed.ig{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.feed.li{grid-template-columns:minmax(0,1fr)}
+  .feed.ig figcaption b{font-size:17px}.feed.ig figcaption span{font-size:13px}
+  .label{flex-wrap:wrap}
+}
+@media (max-width:600px){.contact .meta{grid-template-columns:1fr 1fr}}
+
 @media (prefers-reduced-motion:reduce){.chip i{animation:none}.btn:hover{transform:none}}
 
 </style>
@@ -544,9 +577,9 @@ details.more .more-in .facts{margin-top:8px}
       <h1 aria-label="Mageshwar Selvam"><span aria-hidden="true">Mageshwar</span><span aria-hidden="true"><em>Selvam.</em></span></h1>
     </div>
     <div class="wall" aria-hidden="true">
-      <div class="col"><div class="run"><video class="r916" src="assets/hero-trackerwave.mp4" poster="assets/trackerwave-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r45" src="assets/img/one-stop-maintenance-arudra-post-mock-up-9d82ad60.jpg" alt=""><img class="r45" src="assets/img/founder-led-reel-layer-with-me-97173cef.jpg" alt=""><img class="r1" src="assets/img/hope-you-are-doing-good-short-film-title-card-90d2dbba.jpg" alt=""><img class="r45" src="assets/img/velvet-green-velvet-lapel-close-up-a5e65b51.jpg" alt=""><video class="r916" src="assets/hero-trackerwave.mp4" poster="assets/trackerwave-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r45" src="assets/img/one-stop-maintenance-arudra-post-mock-up-9d82ad60.jpg" alt=""><img class="r45" src="assets/img/founder-led-reel-layer-with-me-97173cef.jpg" alt=""><img class="r1" src="assets/img/hope-you-are-doing-good-short-film-title-card-90d2dbba.jpg" alt=""><img class="r45" src="assets/img/velvet-green-velvet-lapel-close-up-a5e65b51.jpg" alt=""></div></div>
-      <div class="col"><div class="run"><img class="r34" src="assets/img/arudra-engineers-exhibition-stand-with-branded-f-a4365c70.jpg" alt=""><video class="r34" src="assets/hero-ms.mp4" poster="assets/ms-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r1" src="assets/img/arudra-instagram-post-it-s-not-just-paint-it-s-p-2f7c0df4.jpg" alt=""><img class="r45" src="assets/img/dubai-edition-reel-one-city-five-scents-01807570.jpg" alt=""><img class="r1" src="assets/img/trackerwave-product-film-every-asset-every-secon-1a3519dc.jpg" alt=""><img class="r34" src="assets/img/arudra-engineers-exhibition-stand-with-branded-f-a4365c70.jpg" alt=""><video class="r34" src="assets/hero-ms.mp4" poster="assets/ms-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r1" src="assets/img/arudra-instagram-post-it-s-not-just-paint-it-s-p-2f7c0df4.jpg" alt=""><img class="r45" src="assets/img/dubai-edition-reel-one-city-five-scents-01807570.jpg" alt=""><img class="r1" src="assets/img/trackerwave-product-film-every-asset-every-secon-1a3519dc.jpg" alt=""></div></div>
-      <div class="col"><div class="run"><img class="r45" src="assets/img/infant-security-trackerwave-post-mock-up-d4ff3e96.jpg" alt=""><img class="r45" src="assets/img/signature-ms-lapel-pin-on-a-check-jacket-5dc54e8c.jpg" alt=""><img class="r45" src="assets/img/where-the-scent-begins-episode-1-vanilla-reel-co-64af26f3.jpg" alt=""><img class="r169" src="assets/img/smart-visitor-management-campaign-visual-5256deef.jpg" alt=""><img class="r45" src="assets/img/evening-black-tie-with-bow-tie-708f1dcd.jpg" alt=""><img class="r45" src="assets/img/infant-security-trackerwave-post-mock-up-d4ff3e96.jpg" alt=""><img class="r45" src="assets/img/signature-ms-lapel-pin-on-a-check-jacket-5dc54e8c.jpg" alt=""><img class="r45" src="assets/img/where-the-scent-begins-episode-1-vanilla-reel-co-64af26f3.jpg" alt=""><img class="r169" src="assets/img/smart-visitor-management-campaign-visual-5256deef.jpg" alt=""><img class="r45" src="assets/img/evening-black-tie-with-bow-tie-708f1dcd.jpg" alt=""></div></div>
+      <div class="col"><div class="run"><video class="r916" src="assets/hero-trackerwave.mp4" poster="assets/trackerwave-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r45" src="assets/img/one-stop-maintenance-arudra-post-mock-up-9d82ad60.jpg" alt=""><img class="r45" src="assets/img/crystal-poster-light.jpg" alt=""><img class="r1" src="assets/img/hope-you-are-doing-good-short-film-title-card-90d2dbba.jpg" alt=""><img class="r45" src="assets/img/velvet-green-velvet-lapel-close-up-a5e65b51.jpg" alt=""><video class="r916" src="assets/hero-trackerwave.mp4" poster="assets/trackerwave-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r45" src="assets/img/one-stop-maintenance-arudra-post-mock-up-9d82ad60.jpg" alt=""><img class="r45" src="assets/img/crystal-poster-light.jpg" alt=""><img class="r1" src="assets/img/hope-you-are-doing-good-short-film-title-card-90d2dbba.jpg" alt=""><img class="r45" src="assets/img/velvet-green-velvet-lapel-close-up-a5e65b51.jpg" alt=""></div></div>
+      <div class="col"><div class="run"><img class="r34" src="assets/img/arudra-engineers-exhibition-stand-with-branded-f-a4365c70.jpg" alt=""><video class="r34" src="assets/hero-ms.mp4" poster="assets/ms-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r1" src="assets/img/arudra-instagram-post-it-s-not-just-paint-it-s-p-2f7c0df4.jpg" alt=""><img class="r45" src="assets/img/crystal-poster-oud.jpg" alt=""><img class="r1" src="assets/img/trackerwave-product-film-every-asset-every-secon-1a3519dc.jpg" alt=""><img class="r34" src="assets/img/arudra-engineers-exhibition-stand-with-branded-f-a4365c70.jpg" alt=""><video class="r34" src="assets/hero-ms.mp4" poster="assets/ms-reel-poster.jpg" muted loop playsinline preload="none"></video><img class="r1" src="assets/img/arudra-instagram-post-it-s-not-just-paint-it-s-p-2f7c0df4.jpg" alt=""><img class="r45" src="assets/img/crystal-poster-oud.jpg" alt=""><img class="r1" src="assets/img/trackerwave-product-film-every-asset-every-secon-1a3519dc.jpg" alt=""></div></div>
+      <div class="col"><div class="run"><img class="r45" src="assets/img/infant-security-trackerwave-post-mock-up-d4ff3e96.jpg" alt=""><img class="r45" src="assets/img/signature-ms-lapel-pin-on-a-check-jacket-5dc54e8c.jpg" alt=""><img class="r45" src="assets/img/crystal-poster-rose.jpg" alt=""><img class="r169" src="assets/img/smart-visitor-management-campaign-visual-5256deef.jpg" alt=""><img class="r45" src="assets/img/evening-black-tie-with-bow-tie-708f1dcd.jpg" alt=""><img class="r45" src="assets/img/infant-security-trackerwave-post-mock-up-d4ff3e96.jpg" alt=""><img class="r45" src="assets/img/signature-ms-lapel-pin-on-a-check-jacket-5dc54e8c.jpg" alt=""><img class="r45" src="assets/img/crystal-poster-rose.jpg" alt=""><img class="r169" src="assets/img/smart-visitor-management-campaign-visual-5256deef.jpg" alt=""><img class="r45" src="assets/img/evening-black-tie-with-bow-tie-708f1dcd.jpg" alt=""></div></div>
     </div>
     <div class="pitch">
       <p class="lines">I plan it. I film it. <em>I make it sell.</em></p>
@@ -584,6 +617,19 @@ details.more .more-in .facts{margin-top:8px}
       <button class="snd" type="button" id="twsnd" aria-pressed="false">🔊&nbsp; Tap for sound</button>
     </div>
     <p class="cap">Assets, tasks, patients, visitors and queues. All from one phone.<span>Concept reel · 3D motion graphics · 40 seconds · 2025</span></p>
+  </div>
+</section>
+
+<!-- Featured film -->
+<section class="film" id="film-feature" aria-label="Featured film: Arudra Coatings">
+  <div class="in">
+    <span class="tagl">Featured film · Arudra Coatings</span>
+    <h2>It's not just paint. <em>It's armour.</em></h2>
+    <div class="screen">
+      <video id="arfilm" src="assets/arudra-film.mp4" poster="assets/arudra-film-poster.jpg" muted loop playsinline preload="none" aria-label="Arudra Coatings store launch film: steel words, pipelines, tanks, pumps and impellers are coated on screen, ending on the address arudracoatings.com"></video>
+      <button class="snd" type="button" id="arsnd" aria-pressed="false">🔊&nbsp; Tap for sound</button>
+    </div>
+    <p class="cap">Launching an online store for industrial coatings.<span>Concept film · 3D motion graphics · 20 seconds · 2026</span></p>
   </div>
 </section>
 
@@ -629,7 +675,7 @@ details.more .more-in .facts{margin-top:8px}
     </div>
     <div class="vgroup">
       <h3>Storytelling</h3>
-      <div class="vgrid">
+      <div class="vgrid two">
         <a class="vcard" href="https://youtu.be/DB7Bgw-r-MM" target="_blank" rel="noopener"><div class="th"><img src="assets/img/thumbnail-hope-you-are-doing-good-tamil-short-fi-5067c381.jpg" alt="Thumbnail: Hope You Are Doing Good · Tamil short film" loading="lazy"><svg class="play" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg><span class="yt">YouTube ↗</span></div><div class="meta"><span class="av" style="background:#ff4d1f">M</span><div><b>Hope You Are Doing Good · Tamil short film</b><span>Moon Light Tamil</span><em>Short film · writer &amp; director</em></div></div></a>
         <a class="vcard" href="https://youtu.be/Mo6MAtC7cGE" target="_blank" rel="noopener"><div class="th"><img src="assets/img/thumbnail-iheal-guest-contributors-the-empathy-n-c203ea99.jpg" alt="Thumbnail: #iheal Guest Contributors · The Empathy Nudge" loading="lazy"><svg class="play" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg><span class="yt">YouTube ↗</span></div><div class="meta"><span class="av" style="background:#2f7d6d">D</span><div><b>#iheal Guest Contributors · The Empathy Nudge</b><span>Dr Suryakumari Duggirala</span><em>Podcast series · video edit</em></div></div></a>
       </div>
@@ -640,7 +686,7 @@ details.more .more-in .facts{margin-top:8px}
   <div class="g">
     <div class="label small"><span>Selected work</span><span class="mid">8 projects</span></div>
     <ol>
-      <li><a href="#p7"><span class="n small mid">01</span><span class="t">A luxury Instagram concept for a fragrance brand</span><span class="c small">Kayali (spec)</span><span class="d small mid">Social, design</span><span class="y small mid">2026</span></a></li>
+      <li><a href="#p7"><span class="n small mid">01</span><span class="t">Crystal: one perfume bottle, three moods</span><span class="c small">Crystal (concept)</span><span class="d small mid">3D, art direction</span><span class="y small mid">2026</span></a></li>
       <li><a href="#p8"><span class="n small mid">02</span><span class="t">A quiet-luxury tailoring brand, from one Reel</span><span class="c small">MS (concept)</span><span class="d small mid">Film, social, design</span><span class="y small mid">2026</span></a></li>
       <li><a href="#p2"><span class="n small mid">03</span><span class="t">One identity, five business lines</span><span class="c small">Arudra Engineers</span><span class="d small mid">Brand, collateral</span><span class="y small mid">2025–26</span></a></li>
       <li><a href="#p6"><span class="n small mid">04</span><span class="t">A trade-show stand, 60+ qualified leads</span><span class="c small">Arudra Engineers</span><span class="d small mid">Events, collateral</span><span class="y small mid">2025–26</span></a></li>
@@ -654,32 +700,23 @@ details.more .more-in .facts{margin-top:8px}
 <section class="proj" id="p7">
   <div class="g">
     <div class="head">
-      <div class="who small"><span>01 · Spec concept</span><br><span class="mid">Social strategy &amp; design · 2026</span></div>
-      <h2>A luxury Instagram concept for a fragrance brand I admire.</h2>
+      <div class="who small"><span>01 · Concept brand</span><br><span class="mid">3D posters &amp; art direction · 2026</span></div>
+      <h2>Crystal: one perfume bottle, three moods.</h2>
     </div>
-    <div class="kwrap">
-    <div class="kgrid">
-      <figure><img loading="lazy" src="assets/img/launch-teaser-something-new-is-blooming-af0830f1.jpg" alt="Launch teaser: Something new is blooming"></figure>
-      <figure><img loading="lazy" src="assets/img/where-the-scent-begins-episode-3-rose-reel-cover-d153d96e.jpg" alt="Where the Scent Begins, episode 3: Rose Reel cover"></figure>
-      <figure><img loading="lazy" src="assets/img/dubai-edition-reel-one-city-five-scents-01807570.jpg" alt="Dubai Edition Reel: One city, five scents"></figure>
-      <figure><img loading="lazy" src="assets/img/carousel-the-art-of-layering-081698c4.jpg" alt="Carousel: The Art of Layering"></figure>
-      <figure><img loading="lazy" src="assets/img/where-the-scent-begins-episode-2-oud-reel-cover-ac787845.jpg" alt="Where the Scent Begins, episode 2: Oud Reel cover"></figure>
-      <figure><img loading="lazy" src="assets/img/community-post-your-scent-your-story-e192a5d2.jpg" alt="Community post: Your scent, your story"></figure>
-      <figure><img loading="lazy" src="assets/img/founder-led-reel-layer-with-me-97173cef.jpg" alt="Founder-led Reel: Layer with me"></figure>
-      <figure><img loading="lazy" src="assets/img/quote-post-a-fragrance-is-a-memory-you-choose-to-9566a604.jpg" alt="Quote post: A fragrance is a memory you choose to wear"></figure>
-      <figure><img loading="lazy" src="assets/img/where-the-scent-begins-episode-1-vanilla-reel-co-64af26f3.jpg" alt="Where the Scent Begins, episode 1: Vanilla Reel cover"></figure>
-    </div>
-        <figure class="kreel"><canvas id="kreel" role="img" aria-label="Concept animatic: an unbranded perfume bottle shatters and its fragrance spreads into a glowing globe, with the line Fragrance for the world."></canvas></figure>
+    <div class="feed posters">
+      <figure><button class="zoom" type="button" aria-label="Enlarge: Crystal poster"><img loading="lazy" width="1200" height="1500" src="assets/img/crystal-poster-light.jpg" alt="Crystal poster: a cut-crystal perfume bottle glowing amber among raw crystals, with the line Wear the light."></button><figcaption><b>Wear the light.</b><span>Crystal · Eau de parfum</span></figcaption></figure>
+      <figure><button class="zoom" type="button" aria-label="Enlarge: Crystal Rose poster"><img loading="lazy" width="1200" height="1500" src="assets/img/crystal-poster-rose.jpg" alt="Crystal Rose poster: the same bottle in pink with falling rose petals, with the line Wear the bloom."></button><figcaption><b>Wear the bloom.</b><span>Rose · Eau de parfum</span></figcaption></figure>
+      <figure><button class="zoom" type="button" aria-label="Enlarge: Crystal Oud poster"><img loading="lazy" width="1200" height="1500" src="assets/img/crystal-poster-oud.jpg" alt="Crystal Oud poster: the bottle in a beam of light with oud wood and smoke, with the line Wear the dark."></button><figcaption><b>Wear the dark.</b><span>Oud · Eau de parfum</span></figcaption></figure>
     </div>
     <details class="more"><summary><span>Read the case study</span></summary><div class="more-in"><div class="facts small">
-      <div><span class="mid">My role</span><p>Strategy, content plan, art direction and design</p></div>
-      <div><span class="mid">Brand</span><p>Kayali (fragrance)</p></div>
-      <div><span class="mid">Output</span><p>9-post grid with a post-by-post plan, plus a concept animatic for the hero film</p></div>
-      <div><span class="mid">Note</span><p>Unofficial spec concept, not affiliated with or commissioned by Kayali</p></div>
+      <div><span class="mid">My role</span><p>Concept, brand name and art direction</p></div>
+      <div><span class="mid">Brand</span><p>Crystal, a concept brand of my own</p></div>
+      <div><span class="mid">Output</span><p>Three launch posters in 4:5</p></div>
+      <div><span class="mid">Look</span><p>Cut crystal, one strong light, colour led by the scent</p></div>
     </div>
     <div class="copy">
-      <p>Kayali's feed works because the founder shows up in the Reels herself: it feels personal, and the UTM-tracked bio link shows the account is run with data. To grow into an international luxury fragrance house, it also needs a more cinematic, editorial layer.</p>
-      <p>The hero series, <em>Where the Scent Begins</em>, follows one key note (vanilla, oud, rose) back to its origin in 20–30 second Reels, narrated by the founder and ending in a tracked link. Around it sit a founder ritual Reel, a layering carousel, community posts, a Dubai Edition Reel and a launch teaser, alternating dark Reels with light editorial posts. I sketch film ideas as quick animatics first, so the story can be judged before anything is shot.</p>
+      <p>Crystal is an imagined perfume house. The bottle is the hero: cut like a gemstone, so the light passing through it does the selling.</p>
+      <p>The bottle, the layout and the type never change. Only the world around it does: raw crystals for the signature scent, falling petals for Rose, wood and smoke for Oud. That keeps three scents looking like one family. Everything in the posters is 3D; nothing was photographed.</p>
     </div></div></details>
   </div>
 </section><section class="proj" id="p8">
@@ -947,7 +984,7 @@ details.more .more-in .facts{margin-top:8px}
       <div class="col">
         <h4>Capabilities</h4>
         <div class="it"><b>Creative</b><p>Video editing in Premiere Pro, design in Canva, brand identity rollout, collateral, pitch decks, social content, events, logo design, film (01–05)</p></div>
-        <div class="it"><b>Strategy</b><p>Positioning and messaging, audience research, campaign planning, SEO strategy, paid acquisition (01, 02, 06, 07, 08)</p></div>
+        <div class="it"><b>Strategy</b><p>Positioning and messaging, audience research, campaign planning, SEO strategy, paid acquisition (02, 06, 07, 08)</p></div>
         <div class="it"><b>Execution</b><p>Google Ads, GA4, Search Console, Ahrefs, SEMrush, WordPress, Mailchimp, Zoho CRM, HubSpot, SQL (06, 07, 08)</p></div>
       </div>
       <div class="col">
@@ -985,87 +1022,6 @@ details.more .more-in .facts{margin-top:8px}
 })();
 </script><script>
 (function(){
-var c=document.getElementById('kreel'); if(!c) return;
-var x=c.getContext('2d'), W=540, H=960, L=10;
-var dpr=Math.min(window.devicePixelRatio||1,2); c.width=W*dpr; c.height=H*dpr; x.scale(dpr,dpr);
-function rnd(a,b){return a+Math.random()*(b-a);}
-function cl(v){return v<0?0:v>1?1:v;}
-function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
-var cx=270, bx=180, by=390, bw=180, bh=260, gx=270, gy=430, R=185;
-// shards
-var sh=[], cols=6, rows=8, P=[];
-for(var j=0;j<=rows;j++){P[j]=[];for(var i=0;i<=cols;i++){var px=bx+bw*i/cols, py=by+bh*j/rows;
- if(i>0&&i<cols)px+=rnd(-9,9); if(j>0&&j<rows)py+=rnd(-9,9); P[j][i]=[px,py];}}
-function addTri(a,b,d){var mx=(a[0]+b[0]+d[0])/3,my=(a[1]+b[1]+d[1])/3,dx=mx-cx,dy=my-(by+bh*.45),m=Math.sqrt(dx*dx+dy*dy)||1;
- sh.push({p:[[a[0]-mx,a[1]-my],[b[0]-mx,b[1]-my],[d[0]-mx,d[1]-my]],mx:mx,my:my,vx:dx/m*rnd(160,420),vy:dy/m*rnd(160,420)-rnd(0,120),r:rnd(-6,6),liq:my>by+60});}
-for(var j=0;j<rows;j++)for(var i=0;i<cols;i++){var a=P[j][i],b=P[j][i+1],d=P[j+1][i],e=P[j+1][i+1];addTri(a,b,d);addTri(b,e,d);}
-// particles + globe targets
-var N=900, pt=[], ga=Math.PI*(3-Math.sqrt(5));
-for(var k=0;k<N;k++){var yy=1-2*(k+.5)/N, rr=Math.sqrt(1-yy*yy), th=ga*k;
- var sx=rnd(bx+10,bx+bw-10), sy=rnd(by+70,by+bh-10), an=rnd(0,Math.PI*2), rd=rnd(120,380);
- var col=[[226,190,120],[214,130,150],[246,232,205]][k%3];
- pt.push({gx:Math.cos(th)*rr,gy:yy,gz:Math.sin(th)*rr,sx:sx,sy:sy,bx:cx+Math.cos(an)*rd,by:gy+Math.sin(an)*rd*.9,d:rnd(0,.5),c:col,s:rnd(1.2,2.6)});}
-var cracks=[];for(var q=0;q<6;q++){var a0=q/6*Math.PI*2+rnd(-.3,.3),seg=[[300,470]],px=300,py=470;
- for(var s=0;s<5;s++){px+=Math.cos(a0+rnd(-.5,.5))*rnd(14,26);py+=Math.sin(a0+rnd(-.5,.5))*rnd(14,26);seg.push([px,py]);}cracks.push(seg);}
-function rr_(X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath();}
-function bg(){var g=x.createRadialGradient(cx,430,40,cx,480,620);g.addColorStop(0,'#4a2438');g.addColorStop(.55,'#24121c');g.addColorStop(1,'#0e080b');x.fillStyle=g;x.fillRect(0,0,W,H);}
-function bottle(t,shake){x.save();x.translate(shake,0);
- // cap
- var cg=x.createLinearGradient(228,0,312,0);cg.addColorStop(0,'#8c6a32');cg.addColorStop(.5,'#e6c98a');cg.addColorStop(1,'#8c6a32');
- x.fillStyle=cg;rr_(226,282,88,62,8);x.fill();
- x.fillStyle='rgba(240,220,180,.35)';x.fillRect(244,344,52,46);
- // body glass
- rr_(bx,by,bw,bh,28);var gg=x.createLinearGradient(bx,0,bx+bw,0);gg.addColorStop(0,'rgba(250,232,200,.30)');gg.addColorStop(.5,'rgba(250,232,200,.12)');gg.addColorStop(1,'rgba(250,232,200,.30)');x.fillStyle=gg;x.fill();
- x.save();rr_(bx,by,bw,bh,28);x.clip();
- var lg=x.createLinearGradient(0,by+60,0,by+bh);lg.addColorStop(0,'rgba(214,150,80,.75)');lg.addColorStop(1,'rgba(150,80,40,.9)');x.fillStyle=lg;x.fillRect(bx,by+60,bw,bh);
- var sw=cl((t-.4)/1.4); if(sw>0&&sw<1){var sx=bx-120+sw*(bw+240);var s2=x.createLinearGradient(sx-40,0,sx+40,0);s2.addColorStop(0,'rgba(255,255,255,0)');s2.addColorStop(.5,'rgba(255,255,255,.45)');s2.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=s2;x.fillRect(bx,by,bw,bh);}
- x.fillStyle='rgba(255,255,255,.22)';x.fillRect(bx+18,by+16,10,bh-40);
- x.restore();
- rr_(bx,by,bw,bh,28);x.strokeStyle='rgba(230,200,140,.8)';x.lineWidth=2;x.stroke();
- // cracks
- var cp=cl((t-2)/1);if(cp>0){x.strokeStyle='rgba(255,250,240,.9)';x.lineWidth=1.6;for(var i=0;i<cracks.length;i++){var sg=cracks[i],n=Math.floor(cp*(sg.length-1)*1.0)+1;x.beginPath();x.moveTo(sg[0][0],sg[0][1]);for(var k=1;k<=Math.min(n,sg.length-1);k++)x.lineTo(sg[k][0],sg[k][1]);x.stroke();}}
- x.restore();}
-function globeLines(a,al){x.save();x.globalAlpha=al;x.strokeStyle='rgba(226,190,120,.35)';x.lineWidth=1;
- x.beginPath();x.arc(gx,gy,R,0,Math.PI*2);x.stroke();
- x.beginPath();x.ellipse(gx,gy,R,R*.18,0,0,Math.PI*2);x.stroke();
- for(var m=0;m<3;m++){var ang=a+m*Math.PI/3,w=Math.abs(Math.cos(ang))*R;x.beginPath();x.ellipse(gx,gy,w,R,0,0,Math.PI*2);x.stroke();}
- x.restore();}
-function text(t){var a=cl((t-6.2)/1);if(a<=0)return;x.save();x.globalAlpha=a;x.textAlign='center';x.fillStyle='#f6efe4';
- x.font='italic 400 64px "Crimson Text",Georgia,serif';x.fillText('Fragrance',cx,760);x.fillText('for the world.',cx,830);
- x.globalAlpha=a*.85;x.fillStyle='#c9a460';x.font='500 15px Inter,Arial,sans-serif';
- if(x.letterSpacing!==undefined)x.letterSpacing='5px';x.fillText('WHERE THE SCENT BEGINS',cx,890);x.restore();}
-function frame(t){bg();
- x.save();x.textAlign='center';x.fillStyle='rgba(201,164,96,.85)';x.font='500 14px Inter,Arial,sans-serif';if(x.letterSpacing!==undefined)x.letterSpacing='5px';x.fillText('CONCEPT ANIMATIC',cx,70);x.restore();
- if(t<3){var shk=t>2.5?Math.sin(t*90)*2*(t-2.5)/.5:0;bottle(t,shk);}
- // flash
- if(t>2.95&&t<3.5){var f=1-Math.abs(t-3.1)/.4;var fg=x.createRadialGradient(300,470,0,300,470,200);fg.addColorStop(0,'rgba(255,240,220,'+(cl(f)*.7)+')');fg.addColorStop(1,'rgba(255,240,220,0)');x.fillStyle=fg;x.beginPath();x.arc(300,470,200,0,Math.PI*2);x.fill();}
- // shards
- var dt=t-3;if(dt>0&&dt<1.8){var fa=1-dt/1.8;for(var i=0;i<sh.length;i++){var s=sh[i];x.save();x.translate(s.mx+s.vx*dt,s.my+s.vy*dt+90*dt*dt);x.rotate(s.r*dt);
-  x.beginPath();x.moveTo(s.p[0][0],s.p[0][1]);x.lineTo(s.p[1][0],s.p[1][1]);x.lineTo(s.p[2][0],s.p[2][1]);x.closePath();
-  x.fillStyle=s.liq?'rgba(214,150,80,'+(.75*fa)+')':'rgba(250,232,200,'+(.35*fa)+')';x.fill();x.strokeStyle='rgba(230,200,140,'+(.9*fa)+')';x.lineWidth=1;x.stroke();x.restore();}
-  var cpy=282-dt*260;x.save();x.globalAlpha=fa;x.translate(cx,cpy+31);x.rotate(dt*2.2);x.fillStyle='#d8b878';rr_(-44,-31,88,62,8);x.fill();x.restore();}
- // particles to globe
- var a=t*.35, glob=cl((t-5.6)/1.2);
- if(glob>0)globeLines(a,glob);
- if(t>3){x.save();x.globalCompositeOperation='lighter';
-  for(var k=0;k<N;k++){var p=pt[k],kk=ease(cl((t-3.1-p.d)/3));if(t-3.1-p.d<0)continue;
-   var X=Math.cos(a)*p.gx+Math.sin(a)*p.gz,Z=-Math.sin(a)*p.gx+Math.cos(a)*p.gz,tx=gx+R*X,ty=gy-R*p.gy;
-   var u=1-kk,px=u*u*p.sx+2*u*kk*p.bx+kk*kk*tx,py=u*u*p.sy+2*u*kk*p.by+kk*kk*ty;
-   var al=(.35+.65*((Z+1)/2))*(kk<1?1:1);al=kk<.9?.85:al;
-   x.fillStyle='rgba('+p.c[0]+','+p.c[1]+','+p.c[2]+','+(al*.9)+')';x.beginPath();x.arc(px,py,p.s*(kk>.9?(.6+.6*(Z+1)/2):1),0,Math.PI*2);x.fill();}
-  x.restore();}
- text(t);
- if(t>9.3){x.fillStyle='rgba(14,8,11,'+cl((t-9.3)/.7)+')';x.fillRect(0,0,W,H);}
-}
-var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(reduce){frame(8.6);return;}
-var vis=true,t0=null;
-if('IntersectionObserver' in window){new IntersectionObserver(function(e){vis=e[0].isIntersecting;}).observe(c);}
-function loop(ts){if(window.__kreelT!==undefined){frame(window.__kreelT);}else if(vis){if(t0===null)t0=ts;frame(((ts-t0)/1000)%L);}requestAnimationFrame(loop);}
-frame(0.2);requestAnimationFrame(loop);
-})();
-</script><script>
-(function(){
   var v=document.getElementById('reel'),b=document.getElementById('sndbtn'),p=document.getElementById('playsnd');
   if(!v)return;
   function set(on){v.muted=!on;b.setAttribute('aria-pressed',on?'true':'false');b.innerHTML=on?'🔇&nbsp; Mute':'🔊&nbsp; Tap for sound';}
@@ -1079,11 +1035,13 @@ frame(0.2);requestAnimationFrame(loop);
 </script>
 <script>
 (function(){
-  var v=document.getElementById('twreel'),b=document.getElementById('twsnd');if(!v)return;
   var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [['twreel','twsnd'],['arfilm','arsnd']].forEach(function(p){
+  var v=document.getElementById(p[0]),b=document.getElementById(p[1]);if(!v)return;
   function set(on){v.muted=!on;b.setAttribute('aria-pressed',on?'true':'false');b.innerHTML=on?'🔇&nbsp; Mute':'🔊&nbsp; Tap for sound';}
   b.addEventListener('click',function(){var on=v.muted;if(on)v.currentTime=0;set(on);v.play();});
-  if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting){if(!calm)v.play().catch(function(){});}else{v.pause();set(false);}},{threshold:.3}).observe(v);}
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[e.length-1].isIntersecting){if(!calm)v.play().catch(function(){});}else{v.pause();set(false);}},{threshold:.3}).observe(v);}
+  });
 })();
 </script>
 <script>
