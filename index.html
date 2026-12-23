@@ -2,6 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+/* Google Analytics: counts visits on the live site only */
+if(location.hostname==='mageshwarselvam.github.io'){
+  var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-HKGYCP0LQV';document.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+  gtag('js',new Date());gtag('config','G-HKGYCP0LQV');
+}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mageshwar Selvam · Social, Content &amp; Brand · Portfolio</title>
 <meta name="description" content="Social, content and brand marketer in Dubai. Showreel, case studies and results: 4.6x ROAS, 60+ qualified leads from one trade show, +40% organic traffic.">
@@ -994,6 +1002,21 @@ frame(0.2);requestAnimationFrame(loop);
   setInterval(function(){if(bg&&!v.paused&&Math.abs(bg.currentTime-v.currentTime)>0.4)bg.currentTime=v.currentTime;},1500);
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
 })();
+</script>
+<script>
+/* what visitors click */
+document.addEventListener('click',function(e){
+  if(!window.gtag)return;
+  var el=e.target.closest('a,#playsnd,#sndbtn');if(!el)return;
+  var h=el.getAttribute('href')||'',n='';
+  if(el.id==='playsnd'||(el.id==='sndbtn'&&el.getAttribute('aria-pressed')==='true'))n='showreel_play';
+  else if(/\.pdf$/.test(h))n='cv_download';
+  else if(/youtu/.test(h))n='video_click';
+  else if(/^mailto:/.test(h))n='email_click';
+  else if(/^tel:/.test(h))n='phone_click';
+  else if(/linkedin\.com/.test(h))n='linkedin_click';
+  if(n)gtag('event',n,{link_url:h});
+});
 </script>
 </body>
 </html>
