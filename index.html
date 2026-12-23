@@ -470,6 +470,14 @@ details.more .more-in .facts{margin-top:8px}
 .hero2 .ctas .btn{font-size:clamp(15px,1.25cqi,17px);padding:clamp(13px,1.1cqi,16px) clamp(20px,2cqi,28px)}
 @media (max-width:600px){.hero2 h1{font-size:clamp(48px,22.3cqi,120px)!important}}
 
+/* ===== Trackerwave motion reel (video section) ===== */
+.twreel{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:12px}
+.twreel .phone{width:min(78vw,330px);background:#e9edf0;border-color:var(--hair);box-shadow:0 24px 60px rgba(40,25,10,.22)}
+.twreel h4{font:600 clamp(32px,4vw,60px)/1 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.twreel p{margin-top:16px;max-width:46ch}
+.twreel p.small{margin-top:14px}
+@media (max-width:760px){.twreel{grid-template-columns:1fr}.twreel .phone{justify-self:center}}
+
 @media (prefers-reduced-motion:reduce){.chip i{animation:none}.btn:hover{transform:none}}
 
 </style>
@@ -548,6 +556,20 @@ details.more .more-in .facts{margin-top:8px}
     <div class="shead">
       <div class="who small"><span>Video &amp; film</span><br><span class="mid">Premiere Pro · CapCut</span></div>
       <h2>Stories on screen, from product films to short films.</h2>
+    </div>
+    <div class="vgroup">
+      <h3>Motion graphics</h3>
+      <div class="twreel">
+        <div class="phone">
+          <video id="twreel" src="assets/trackerwave-reel.mp4" poster="assets/trackerwave-reel-poster.jpg" muted loop playsinline preload="none" aria-label="Trackerwave reel: 3D motion graphics showing how the app tracks assets, tasks, patients, visitors and queues inside a hospital"></video>
+          <button class="snd" type="button" id="twsnd" aria-pressed="false">🔊&nbsp; Tap for sound</button>
+        </div>
+        <div>
+          <h4>GPS for outdoors. RTLS for indoors.</h4>
+          <p>A 40-second vertical reel for Trackerwave: assets, tasks, patients, visitors and queues, all handled from one phone.</p>
+          <p class="small mid">Concept reel · 3D motion graphics and rebuilt app UI · 2026</p>
+        </div>
+      </div>
     </div>
     <div class="vgroup">
       <h3>Brand &amp; product</h3>
@@ -1005,6 +1027,15 @@ frame(0.2);requestAnimationFrame(loop);
   if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting){v.play().catch(function(){});bg&&bg.play().catch(function(){});}else{v.pause();bg&&bg.pause();}},{threshold:.25}).observe(v);}
   setInterval(function(){if(bg&&!v.paused&&Math.abs(bg.currentTime-v.currentTime)>0.4)bg.currentTime=v.currentTime;},1500);
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('twreel'),b=document.getElementById('twsnd');if(!v)return;
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function set(on){v.muted=!on;b.setAttribute('aria-pressed',on?'true':'false');b.innerHTML=on?'🔇&nbsp; Mute':'🔊&nbsp; Tap for sound';}
+  b.addEventListener('click',function(){var on=v.muted;if(on)v.currentTime=0;set(on);v.play();});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting){if(!calm)v.play().catch(function(){});}else{v.pause();set(false);}},{threshold:.3}).observe(v);}
 })();
 </script>
 <script>
