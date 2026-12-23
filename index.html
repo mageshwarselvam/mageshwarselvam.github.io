@@ -472,18 +472,18 @@ details.more .more-in .facts{margin-top:8px}
 
 /* ===== Hero v4: name, small profile photo, moving wall of work ===== */
 .hero4{position:relative;overflow:hidden;background:#100d0a;color:#f1e9dc}
-.hero4 .stage{position:relative;height:clamp(540px,calc(100svh - 176px),860px);padding-left:max(clamp(20px,4vw,64px),calc((100vw - 1440px)/2 + 56px));padding-right:max(0px,calc((100vw - 1680px)/2));display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;column-gap:clamp(14px,1.4vw,24px)}
+.hero4 .stage{position:relative;min-height:clamp(440px,calc(100svh - 176px),860px);padding-left:max(clamp(20px,4vw,64px),calc((100vw - 1440px)/2 + 56px));padding-right:max(0px,calc((100vw - 1680px)/2));display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;column-gap:clamp(14px,1.4vw,24px)}
 .hero4 .intro{grid-column:1;grid-row:1;align-self:end;min-width:0;padding-top:20px}
-.hero4 h1{margin:clamp(14px,2.4vh,26px) 0 0;font:600 min(9.3vw,158px)/.84 var(--display);letter-spacing:-.035em;color:#f3eadc;white-space:nowrap}
+.hero4 h1{margin:clamp(14px,2.4vh,26px) 0 0;font:600 min(9.3vw,158px,max(17svh,84px))/.84 var(--display);letter-spacing:-.035em;color:#f3eadc;white-space:nowrap}
 .hero4 h1 span{display:block}.hero4 h1 em{color:var(--gold);font-style:italic}
 .hero4 .pitch{grid-column:1;grid-row:2;padding:clamp(18px,3vh,34px) 0 clamp(24px,5vh,52px)}
 .hero4 .lines{font:600 clamp(24px,2.3vw,38px)/1.1 var(--display)}.hero4 .lines em{color:var(--gold)}
 .hero4 .say{margin-top:10px;max-width:44ch;font:500 clamp(15px,1.15vw,18px)/1.5 var(--text);color:#d9cdbb}
 .hero4 .ctas{margin-top:20px}.hero4 .ctas .btn{padding:13px 22px;white-space:nowrap}.hero4 .reach2{margin-top:16px}
-.hero4 .who{display:flex;align-items:center;gap:16px}.hero4 .who img{width:clamp(72px,6.4vw,100px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #100d0a,0 0 0 3.5px var(--gold)}
-.hero4 .wall{grid-column:2;grid-row:1/3;display:flex;gap:clamp(12px,1.2vw,20px);height:100%;min-height:0;overflow:hidden;padding-right:clamp(12px,1.2vw,20px)}
-.hero4 .col{width:clamp(130px,14.2vw,240px);height:100%}
-.hero4 .run{display:flex;flex-direction:column}
+.hero4 .who{display:flex;align-items:center;gap:16px}.hero4 .who img{width:clamp(64px,min(6.4vw,11svh),100px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #100d0a,0 0 0 3.5px var(--gold)}
+.hero4 .wall{grid-column:2;grid-row:1/3;display:flex;gap:clamp(12px,1.2vw,20px);overflow:hidden;padding-right:clamp(12px,1.2vw,20px)}
+.hero4 .col{position:relative;width:clamp(130px,14.2vw,240px)}
+.hero4 .run{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column}
 .hero4 .run>*{display:block;width:100%;height:auto;margin-bottom:clamp(12px,1.2vw,20px);border-radius:12px;object-fit:cover;background:#1c1712;flex:none}
 .hero4 .r45{aspect-ratio:4/5}.hero4 .r34{aspect-ratio:3/4}.hero4 .r916{aspect-ratio:9/16}.hero4 .r1{aspect-ratio:1}.hero4 .r169{aspect-ratio:16/9}
 .hero4 .base{position:relative;max-width:1440px;margin:0 auto;padding:0 clamp(20px,4vw,64px)}
@@ -493,12 +493,14 @@ details.more .more-in .facts{margin-top:8px}
 }
 @keyframes h4up{to{transform:translateY(-50%)}}
 @media (max-width:900px){
-  .hero4 .stage{height:auto;padding:24px 0 0;display:flex;flex-direction:column}
+  .hero4 .stage{min-height:0;padding:24px 0 0;display:flex;flex-direction:column}
   .hero4 .intro,.hero4 .pitch{padding-left:20px;padding-right:20px;align-self:stretch}.hero4 .intro{padding-top:0}
   .hero4 h1{font-size:min(20.4vw,170px);margin-top:18px}.hero4 .who img{width:76px}
   .hero4 .pitch{padding-top:18px;padding-bottom:26px}.hero4 .lines{font-size:clamp(25px,7vw,40px)}
   .hero4 .wall{order:3;height:min(88vw,560px);padding:0 12px;gap:10px;margin-bottom:26px}.hero4 .col{flex:1;width:auto;min-width:0}
 }
+
+@media (max-width:350px){.hero4 .ctas{gap:8px}.hero4 .ctas .btn{padding:12px 14px;font-size:14px}}
 
 /* ===== Trackerwave reel: full-width centrepiece ===== */
 .feat{position:relative;overflow:hidden;color:#fff;background:radial-gradient(58% 62% at 50% 52%,#2b3fb0 0%,rgba(35,42,140,.55) 45%,transparent 78%),#10123f;padding:clamp(30px,4.4vh,56px) clamp(20px,4vw,64px) clamp(34px,4.6vh,60px)}
